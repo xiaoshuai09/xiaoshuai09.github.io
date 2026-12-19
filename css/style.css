@@ -116,6 +116,20 @@ a:hover {
   word-break: break-all;
 }
 
+.contact-list .contact-secondary {
+  margin-top: 14px;
+  font-size: 12px;
+  opacity: 0.76;
+}
+
+.contact-list .contact-secondary:hover {
+  opacity: 1;
+}
+
+.contact-list .contact-secondary a {
+  color: var(--text-light);
+}
+
 .contact-list i,
 .contact-list svg {
   width: 16px;
